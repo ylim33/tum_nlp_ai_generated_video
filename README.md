@@ -39,12 +39,6 @@ The repository does not automate WeDaVinci, PixVerse.ai, or Seedance access. No 
    - Python does not upload prompts, control video-platform accounts, or store platform credentials.
    - The code is responsible for prompt generation, prompt refinement, documentation, and reproducibility.
 
-## Authors
-
-Name(s): Yaoli Ma, Ziyu Guo  
-Course: NLP 2026  
-University: Technical University of Munich  
-Semester / Year: Summer 2026
 
 ## Project Overview
 
